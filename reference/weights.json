@@ -1,0 +1,104 @@
+{
+  "syn_urban_dqn_2022.npz": {
+    "profile": "syn_urban",
+    "method": "dqn",
+    "init": 2022,
+    "episodes": 80,
+    "selected": 80,
+    "variant": "both",
+    "size": [
+      60,
+      1000,
+      10
+    ],
+    "sha256": "ac02acfaf67abb6cbece290ee80a44f6fe49ffac38a56f6f9a3b63759ea03528",
+    "device": "cpu",
+    "python": "3.13.18",
+    "numpy": "2.5.5"
+  },
+  "syn_urban_dqn_2023.npz": {
+    "profile": "syn_urban",
+    "method": "dqn",
+    "init": 2023,
+    "episodes": 80,
+    "selected": 60,
+    "variant": "both",
+    "size": [
+      60,
+      1000,
+      10
+    ],
+    "sha256": "9ac3649caf2e318bf401a9e927369b1e5acff3371906953d78c59bb4902eb557",
+    "device": "cpu",
+    "python": "3.13.18",
+    "numpy": "2.5.5"
+  },
+  "syn_urban_dqn_2024.npz": {
+    "profile": "syn_urban",
+    "method": "dqn",
+    "init": 2024,
+    "episodes": 80,
+    "selected": 60,
+    "variant": "both",
+    "size": [
+      60,
+      1000,
+      10
+    ],
+    "sha256": "2fa10f5a49674677ed444f31d7ba52133f1632294027a4d0e417c1d5e7f40bbd",
+    "device": "cpu",
+    "python": "3.13.18",
+    "numpy": "2.5.5"
+  },
+  "syn_urban_rainbow_2022.npz": {
+    "profile": "syn_urban",
+    "method": "rainbow",
+    "init": 2022,
+    "episodes": 80,
+    "selected": 80,
+    "variant": "both",
+    "size": [
+      60,
+      1000,
+      10
+    ],
+    "sha256": "f74c9bf26decbd6d54dc7d47477652a4be8566a13f8cf72522ce4d18a0092e1c",
+    "device": "cpu",
+    "python": "3.13.18",
+    "numpy": "2.5.5"
+  },
+  "syn_urban_rainbow_2023.npz": {
+    "profile": "syn_urban",
+    "method": "rainbow",
+    "init": 2023,
+    "episodes": 80,
+    "selected": 80,
+    "variant": "both",
+    "size": [
+      60,
+      1000,
+      10
+    ],
+    "sha256": "1732c8d4647841beec5fedb8edfe27a27545249bdb61f20055d4c3fbce16195e",
+    "device": "cpu",
+    "python": "3.13.18",
+    "numpy": "2.5.5"
+  },
+  "syn_urban_rainbow_2024.npz": {
+    "profile": "syn_urban",
+    "method": "rainbow",
+    "init": 2024,
+    "episodes": 80,
+    "selected": 80,
+    "variant": "both",
+    "size": [
+      60,
+      1000,
+      10
+    ],
+    "sha256": "b888ae11e10214b07cc09ce551f4dfc0d695d5d0cb18ef114fd619c7fa7cb902",
+    "device": "cpu",
+    "python": "3.13.18",
+    "numpy": "2.5.5"
+  }
+}
